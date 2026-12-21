@@ -1,0 +1,36 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+  background: #fafafa;
+  overflow: hidden;
+  transition: box-shadow var(--dur-base) var(--ease-out);
+}
+.card:hover { box-shadow: var(--shadow-card); }
+
+.header { display: flex; align-items: center; gap: 14px; padding: 26px 30px; background: var(--color-surface); }
+.avatar {
+  display: grid; place-items: center; flex: none;
+  width: 36px; height: 36px; border-radius: 50%; object-fit: cover;
+  background: #8c80d6; color: #fff; font-size: 0.75rem; font-weight: 700;
+}
+.who { flex: 1; min-width: 0; }
+.name { font-size: 0.75rem; font-weight: 700; color: var(--color-ink); }
+.role { font-size: 0.75rem; color: var(--color-body); }
+.link { display: grid; place-items: center; color: #b9b9c2; transition: color var(--dur-base), transform var(--dur-base) var(--ease-spring); }
+a.link:hover { color: var(--color-brand); transform: scale(1.15); }
+.in { width: 16px; height: 16px; fill: currentcolor; }
+
+.quote {
+  flex: 1;
+  margin: 0;
+  padding: 36px clamp(24px, 6%, 64px) 20px;
+  font-size: clamp(1.0625rem, 1.9vw, 1.3125rem);
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--color-body);
+}
+.meta { display: flex; gap: 10px; padding: 0 clamp(24px, 6%, 64px) 28px; font-size: 0.6875rem; color: var(--color-muted); }
