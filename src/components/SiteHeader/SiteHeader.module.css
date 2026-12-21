@@ -1,0 +1,39 @@
+.header { position: sticky; top: 0; z-index: 20; background: var(--color-brand); color: #fff; }
+.inner { position: relative; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.brand { display: inline-flex; align-items: baseline; gap: 6px; color: inherit; text-decoration: none; font-size: 0.75rem; letter-spacing: 0.04em; }
+.brand strong { font-size: 0.8125rem; }
+.brand span { font-size: 0.625rem; opacity: 0.9; }
+
+.menu { display: grid; place-items: center; width: 40px; height: 40px; color: inherit; }
+.menu svg { width: 22px; height: 22px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; transition: transform var(--dur-base) var(--ease-spring); }
+.menu:hover svg { transform: scaleX(1.2); }
+
+.badge {
+  position: absolute;
+  right: calc(var(--page-pad) + 52px);
+  top: 12px;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-green);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgb(29 29 43 / 22%);
+  transition: transform var(--dur-base) var(--ease-spring), background-color var(--dur-base), box-shadow var(--dur-base);
+}
+.badge:hover:not(:disabled) { transform: scale(1.1) rotate(-6deg); background: var(--color-green-strong); box-shadow: 0 10px 22px rgb(29 29 43 / 28%); }
+.badge:active:not(:disabled) { transform: scale(0.94); }
+.badge:disabled { cursor: default; }
+.badge[data-status='loading'] { animation: pulse 900ms ease-in-out infinite; }
+.check { width: 30px; height: 30px; fill: none; stroke: currentcolor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26; stroke-dashoffset: 26; animation: draw 420ms var(--ease-out) forwards; }
+
+@keyframes pulse { 50% { transform: scale(1.06); } }
+
+@keyframes draw { to { stroke-dashoffset: 0; } }
