@@ -1,0 +1,18 @@
+/* Lattice band behind the top of the cards (light on tablet/desktop, purple on mobile, as in Figma). */
+.section { position: relative; padding-bottom: var(--section-gap); overflow: hidden; }
+.section::before {
+  content: ''; position: absolute; z-index: -1; top: 0; left: 0; right: 0; height: 120px;
+  background:
+    repeating-linear-gradient(45deg, transparent 0 18px, rgb(255 255 255 / 22%) 18px 19px),
+    repeating-linear-gradient(-45deg, transparent 0 18px, rgb(255 255 255 / 22%) 18px 19px),
+    var(--color-brand);
+}
+@media (min-width: 768px) {
+  .section::before {
+    left: 50%; right: auto; width: min(66%, 760px); height: 96px; transform: translateX(-50%);
+    background:
+      repeating-linear-gradient(45deg, transparent 0 18px, var(--color-line) 18px 19px),
+      repeating-linear-gradient(-45deg, transparent 0 18px, var(--color-line) 18px 19px);
+  }
+}
+.section > :global(.container) { position: relative; padding-top: 28px; }

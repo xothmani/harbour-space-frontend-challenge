@@ -1,0 +1,48 @@
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-ink: #1d1d2b;
+  --color-body: #55555f;
+  --color-muted: #8a8a96;
+  --color-line: #e6e6ec;
+  --color-wash: #f6f5fb;
+  --color-brand: #6a5ac7;
+  --color-brand-strong: #5646b0;
+  --color-brand-soft: rgb(106 90 199 / 10%);
+  --color-green: #4aa774;
+  --color-green-strong: #3b8d60;
+  --color-danger: #d92d4a;
+
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(29 29 43 / 6%), 0 10px 28px rgb(29 29 43 / 7%);
+  --shadow-lift: 0 2px 4px rgb(29 29 43 / 8%), 0 18px 40px rgb(106 90 199 / 22%);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+
+  --page-pad: 24px;
+  --page-max: 1040px;
+  --section-gap: 72px;
+  --slide-ratio: 0.86;
+}
+
+/* iPad portrait 768 / iPad Pro portrait 834 */
+@media (min-width: 768px) {
+  :root { --page-pad: 40px; --section-gap: 96px; --slide-ratio: 0.7; }
+}
+
+/* iPad landscape 1024 / iPad Pro landscape 1194 */
+@media (min-width: 1024px) {
+  :root { --page-pad: 56px; --section-gap: 112px; --slide-ratio: 0.58; }
+}
+
+/* Desktop 1440 */
+@media (min-width: 1440px) {
+  :root { --page-pad: 64px; --section-gap: 128px; --slide-ratio: 0.5; }
+}

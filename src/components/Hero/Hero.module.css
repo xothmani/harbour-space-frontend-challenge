@@ -1,0 +1,40 @@
+.hero { display: grid; gap: 40px; padding-block: 48px var(--section-gap); }
+@media (min-width: 1024px) { .hero { grid-template-columns: 1.1fr 1fr; gap: 64px; padding-top: 72px; } }
+
+.copy { display: grid; gap: 20px; justify-items: start; align-content: start; }
+.titleWrap { position: relative; }
+.title { position: relative; z-index: 1; font-size: clamp(2rem, 4.2vw, 2.75rem); font-weight: 500; line-height: 1.12; letter-spacing: -0.01em; color: var(--color-brand); max-width: 14ch; }
+.badge { position: absolute; top: -34px; right: -86px; width: 112px; height: 112px; opacity: 0.75; animation: spin 28s linear infinite; }
+@media (max-width: 767px) { .badge { right: -48px; width: 84px; height: 84px; top: -26px; } }
+.ringText { font-size: 15px; letter-spacing: 3px; fill: var(--color-muted); font-weight: 500; }
+
+.tagline { font-weight: 700; color: var(--color-ink); max-width: 38ch; }
+.body { color: var(--color-body); font-weight: 300; max-width: 46ch; }
+.position { color: var(--color-body); }
+.position strong { color: var(--color-ink); }
+
+.side { position: relative; display: grid; gap: 20px; align-content: start; }
+.powered { display: flex; align-items: center; gap: 16px; }
+.logo { width: 52px; height: 52px; object-fit: contain; }
+.poweredBy { display: block; font-size: 0.8125rem; color: var(--color-muted); }
+.company { font-size: 1.25rem; color: var(--color-ink); }
+
+.box { position: relative; z-index: 1; padding: 20px 24px; border: 1px solid var(--color-line); border-radius: var(--radius-sm); background: var(--color-surface); }
+.boxLabel { margin-bottom: 8px; font-size: 0.75rem; font-weight: 500; color: var(--color-brand); }
+.countdown { font-size: clamp(1.125rem, 2.2vw, 1.5rem); font-weight: 300; color: var(--color-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.colon { color: var(--color-muted); }
+
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; }
+.facts dt { font-size: 0.75rem; font-weight: 500; color: var(--color-brand); }
+.facts dd { font-size: 0.8125rem; color: var(--color-muted); }
+
+.lattice {
+  position: absolute; right: calc(var(--page-pad) * -1); bottom: -64px; width: 62%; height: 120px;
+  background:
+    repeating-linear-gradient(45deg, transparent 0 22px, var(--color-line) 22px 23px),
+    repeating-linear-gradient(-45deg, transparent 0 22px, var(--color-line) 22px 23px);
+  opacity: 0.8;
+}
+@media (max-width: 1023px) { .lattice { display: none; } }
+
+@keyframes spin { to { transform: rotate(360deg); } }
