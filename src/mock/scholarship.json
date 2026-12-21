@@ -1,0 +1,541 @@
+{
+ "id": 3,
+ "scope": "scholarship_pages.show",
+ "slug": "data-science-apprenticeship-zeptolab",
+ "is_published": false,
+ "scholarship": {
+  "scope": "scholarship_pages.show.scholarship",
+  "id": 3,
+  "name": "Data Science Apprenticeship",
+  "description": [
+   {
+    "type": "paragraph",
+    "data": "Harbour.Space has partnered with Zeptolab to open the door for an exciting career in Data Science. We are offering driven talent the unique opportunity to study a Master’s in Data Science at Harbour.Space while working as a Game Analyst Intern at Zeptolab."
+   }
+  ],
+  "location": {
+   "id": 1,
+   "name": "Barcelona",
+   "longitude": 2.154007,
+   "latitude": 41.390205,
+   "description": "Motherland of Harbour.space",
+   "country_id": 198,
+   "acronym": "BCN",
+   "deleted_at": null
+  },
+  "scholarship_start_date": "2020-11-30 00:00:00",
+  "application_end_date": "2020-11-22 00:00:00",
+  "duration": 1,
+  "position": "",
+  "about": [
+   {
+    "type": "paragraph",
+    "data": "Our Apprenticeship opportunities are designed to give talented and driven young people from any background access to top-class education, development opportunities and network. This offer includes a scholarship for a 12 month Master’s degree in Data Science and work experience in an exciting gaming company with the possibility of a job upon graduation."
+   }
+  ],
+  "tuition": 22900,
+  "total_value": 34900,
+  "stipend_per_month": 1000,
+  "stipend_per_year": 12000,
+  "remaining": 0,
+  "study_commitment": 3,
+  "internship_commitment": 4,
+  "study_commitment_text": "The programme consists of fifteen 3-week courses for graduation. Daily classes are 3 hours, plus coursework to complete on your own time.",
+  "internship_commitment_text": "You will learn about the mobile games world, you will have a dedicated mentor who will help you improve your skills, and last but not least, you will help the company make better data-driven decisions.",
+  "work_commitment": 0,
+  "work_commitment_duration": "",
+  "work_commitment_type": "",
+  "credits": 90,
+  "courses": 15,
+  "degree": "Masters",
+  "what_you_will_learn": [
+   {
+    "title": "Data structures & algorithms",
+    "data": "Data structures are key components that can determine the efficiency of data searching, processor speed, and processing multiple requests, while Algorithms are step-by-step procedures that define a set of instructions to be executed in a certain order to get the desired output. These two concepts form the toolkit of the modern computer scientist, and are the foundation of all solutions to real-world complex problems. Youtube, Facebook, Microsoft, Amazon, and other data-heavy websites with tens of millions of users can save a lot of funds with optimized and efficient storage of their data."
+   },
+   {
+    "title": "Statistics",
+    "data": "A statistical background is essential for understanding algorithms and statistical properties that form the backbone of computer science. Statistics is the foundation for data mining, speech recognition, vision and image analysis, data compression, artificial intelligence, and network and traffic modeling. As a Computer Scientist with knowledge of statistical modeling, you will open doors to be able to develop computer hardware, work in software quality control, effectively perform systems performance analysis, efficiently develop algorithms, and much more."
+   },
+   {
+    "data": "Machine learning uses algorithms to learn and improve from data. It’s focused on making programs or agents that exhibit useful learning behaviour, autonomously or in cooperation with teams of other agents, either human or artificial. You will learn to use this technology to create software that is more intuitive, user-friendly and designed for large-scale, commercial use. Most importantly however, you will learn to understand and utilize the iterative aspect of machine learning - it’s decisive for a tech-based future, because as models are exposed to more and more new data, they are able to independently adapt and evolve to better suit their purpose.",
+    "title": "Machine learning"
+   },
+   {
+    "title": "Technical project management",
+    "data": "Managing tech-related or IT projects is similar to traditional project management, but it has an added twist - IT Project Managers need in depth knowledge and understanding of the technical aspects that underlie the project they’re in charge of. You will develop skills that are critical for projects that include hardware and software installation, upgrades, internal and external site maintenance, as well as the development and rollout of new websites, upgrades and features. You will develop familiarity with the popular and relevant technologies, applied methodologies and development models within the organization’s context is also critical to the success of a technical project manager."
+   },
+   {
+    "title": "Data analysis",
+    "data": "Learning to develop algorithms to run computer programs is an important skill, but being able to interpret and make decisions based on the results is a different story altogether. With the exponential growth and value of data in the past years, one could argue that the relevance and importance of Data Analysis has never been greater. You will learn techniques, practices, and methodology of scanning data sets to identify meaningful patterns and correlations between one another. This will serve as the foundation for data driven decisions that will influence not only the way you build and develop projects, but also the methodology and process you need to achieve it."
+   },
+   {
+    "title": "Combinatorics and graphs",
+    "data": "Combinatorics are one of the fundamental principles of efficiency in Computer Science. With a comprehensive understanding of this concept, you are able to effectively count the possible outcomes in a uniform probability experiment, but, most importantly, this skill will help you develop estimates about how many operations a computer algorithm will require. Combine that with Graph Theory, and you have developed the skills to arrange and represent a network structure in various formats - this can help in making the problem easier and deriving more accurate results."
+   }
+  ],
+  "internship_description": [
+   {
+    "type": "paragraph",
+    "data": "Besides from joining the data analysis team, you will learn a great deal about the mobile games world, and will have a dedicated mentor to help improve your skills."
+   }
+  ],
+  "internship_expectation": {
+   "type": "list",
+   "data": [
+    "Helping to make data driven decisions in a live game",
+    "Evaluating the latest game updates",
+    "Making recommendations to improve game performance",
+    "Working closely with product manager and game designers"
+   ]
+  },
+  "internship_potential_roles": {
+   "type": "list",
+   "data": [
+    "Flexible work hours",
+    "Free food in the office kitchen",
+    "Food and transportation allowance",
+    "Game room to borrow video games",
+    "Free goodies and merchandise for the anniversaries/release of games",
+    "Company computer"
+   ]
+  },
+  "program_director_ids": [
+   63
+  ],
+  "program_instructor_ids": [
+   47,
+   17,
+   56
+  ],
+  "who_should_apply_text": [
+   {
+    "data": "Our scholarship programmes exist to enhance access to top-class highereducation and industry for everyone, regardless of background and financial situation.If you’re curious, driven and talented, we want to hear from you.",
+    "type": "paragraph"
+   }
+  ],
+  "university_requirements": {
+   "type": "list",
+   "data": [
+    "Bachelor's Degree",
+    "CV or Linkedin Profile",
+    "Professional fluency in English",
+    "The Maths and Computer Science test"
+   ]
+  },
+  "internship_requirements": {
+   "type": "list",
+   "data": [
+    "Great analytical skills;",
+    "Structured mind and critical thinking skills;",
+    "Strong communication and interpersonal skills;",
+    "Advanced level of written and spoken English;",
+    "Strong drive to learn and passion for mobile games."
+   ]
+  },
+  "encourage_text": [
+   {
+    "data": "We’re actively trying to break the mould, both in education and in the tech industry. This means there’s no such thing as a standard candidate. We’re looking for exceptionally motivated individuals ready to shake up the future.",
+    "type": "paragraph"
+   }
+  ],
+  "faqs": {
+   "items": [
+    {
+     "type": "Application process",
+     "question": "What happens once I conduct the interview with Harbour.Space?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "We will compile your results to present to the University’s Board of Admissions and the company. If your profile is selected, you will be informed about the next steps via email."
+      }
+     ]
+    },
+    {
+     "type": "Application process",
+     "question": "When will I know the outcome of my application?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "After your interview with the Admissions Office, you will be notified about whether you’re moving to the next stage of the application process within the next 10 calendar days. If there are any changes in the timeline, you will be informed by your Admissions Officer."
+      }
+     ]
+    },
+    {
+     "type": "Programme conditions",
+     "question": "How many hours will I dedicate to the classes, homework and internship?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "Harbour.Space programmes are designed for full-time, year-round intensive study, divided into a 3-week module format, one subject at a time."
+      },
+      {
+       "type": "paragraph",
+       "data": "Classes are scheduled for three hours a day, five days a week, for a total of 48 contact hours including examinations, which means that studying requires active participation and maximum concentration."
+      },
+      {
+       "type": "paragraph",
+       "data": "Lectures are held every day either in the morning or in the afternoon, and the final candidate is expected to spend 4-6 hours a day on their internship."
+      },
+      {
+       "type": "paragraph",
+       "data": "Please be aware that you will have to coordinate your weekly schedule with the company and University."
+      }
+     ]
+    },
+    {
+     "type": "Programme conditions",
+     "question": "Can I start by studying/working remotely if I'm not able to be physically present?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "Since all of our classes are designed to be delivered in a hybrid format (online and offline), online classes will still be an option for the 2020-2021 academic year until further notice. Whether working remotely is possible or not has to be discussed with the company."
+      }
+     ]
+    },
+    {
+     "type": "Apprenticeship conditions",
+     "question": "Will I sign an internship contract?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "Yes. Either you will sign an internship contract directly with the company or a three-party agreement between the company, the University and yourself."
+      }
+     ]
+    },
+    {
+     "type": "Application process",
+     "question": "Is the application fee refundable?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "The application fee for Harbour.Space is a non-refundable sum of 125€. This fee guarantees that we maintain the highest possible standard of assessment and screening process. Ultimately, you are applying to a highly competitive Apprenticeship opportunity."
+      }
+     ]
+    },
+    {
+     "type": "Apprenticeship conditions",
+     "question": "Will I be provided with accommodation?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "No. Students are expected to find their own accommodation. We can also recommend some student organizations that could help you with finding accommodation."
+      },
+      {
+       "type": "paragraph",
+       "data": "Here are some websites and apps that may help you find a room or a flat: Badi, Idealista, Fotocasa, Facebook groups."
+      }
+     ]
+    },
+    {
+     "type": "Apprenticeship conditions",
+     "question": "Will I get aa visa?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "All students from non-European Union countries, non-European Economic Area member state countries and not from the Swiss Confederation must obtain a student visa. The student visa allows the holder to remain in Spain in order to seek studies, research, and internship programmes."
+      }
+     ]
+    },
+    {
+     "question": "What happens if I can’t arrive for the starting date?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "In general the company sets the earliest starting date, which can be found at the top of the website. As the university has a rolling admissions policy, enrollment to the class is possible every 3 weeks. Therefore, the starting date can be flexible."
+      }
+     ],
+     "type": "Apprenticeship conditions"
+    },
+    {
+     "type": "Apprenticeship conditions",
+     "question": "Is my living allowance negotiable?",
+     "answer": [
+      {
+       "type": "paragraph",
+       "data": "If you’re selected for the apprenticeship by the company, you’ll have the time to talk and agree on this number with the company itself."
+      }
+     ]
+    }
+   ],
+   "categories": [
+    "Application process",
+    "Programme conditions",
+    "Apprenticeship conditions"
+   ]
+  },
+  "program": {
+   "id": 3,
+   "scope": "scholarship_pages.show.scholarship.program",
+   "name": "Data Science",
+   "about": "Use data science to turn complex, real-world data into insights that shape decisions and products",
+   "discipline": "",
+   "snippet": "While the world holds its breath in anticipation of the Age of the Petabyte, we’re getting ready for the Age of the Exabyte. The Data Science programme is the first dedicated BSc programme in the world.",
+   "description": [
+    {
+     "type": "paragraph",
+     "data": "Harbour.Space’s Data Science programme focuses on key applications of data science, as well as advanced methods in mathematics and data analysis. The programme also offers the opportunity to obtain key soft skills for the professional world including technical project management, writing and presenting. Through completion of the programme, you will learn to conduct data analysis on any scale, develop the software necessary for analysis and present the results in a professional and efficient ways."
+    }
+   ],
+   "focus": "TECH",
+   "is_direct_link": 0,
+   "link": "/data-science",
+   "available": true,
+   "application_process": [
+    {
+     "title": "Application Form",
+     "description": [
+      {
+       "type": "paragraph",
+       "data": "Fill out the application form with your details and CV, and pay the non-refundable 125€ application fee. \nOur Admissions Team will review your profile."
+      }
+     ]
+    },
+    {
+     "title": "Practical Challenge",
+     "description": [
+      {
+       "type": "paragraph",
+       "data": "You will be required to pass a technical challenge set by the company."
+      }
+     ]
+    },
+    {
+     "title": "Personal Interview",
+     "description": [
+      {
+       "type": "paragraph",
+       "data": "Our Admissions Team will then schedule a 30-minute interview with you. \nThis is an opportunity for us to understand your background."
+      }
+     ]
+    },
+    {
+     "title": "Company Interview",
+     "description": [
+      {
+       "type": "paragraph",
+       "data": "If you are a selected candidate, the next step is an interview with the sponsoring company."
+      }
+     ]
+    },
+    {
+     "title": "Results",
+     "description": [
+      {
+       "type": "paragraph",
+       "data": "After you complete your interview with the company, will be contacted by our Admission’s Team with the final results of your application."
+      }
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/programs/photo/12512400-1a06-11eb-8fb0-5feb3a16e41c.jpeg"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/programs/photo/12512400-1a06-11eb-8fb0-5feb3a16e41c.jpeg",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/programs/photo/12512400-1a06-11eb-8fb0-5feb3a16e41c.jpeg"
+    }
+   ],
+   "program_logo": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/programs/icons/gray/42a14e20-2cf7-11f1-962b-4f442f8e7d75.svg"
+  },
+  "company": {
+   "id": 45,
+   "scope": "scholarship_pages.show.scholarship.company",
+   "name": "Zeptolab",
+   "type": "Industrial partner",
+   "color": "#395f9d",
+   "website": null,
+   "rank": 14,
+   "description": [
+    {
+     "type": "paragraph",
+     "data": "ZeptoLab is a global gaming company dedicated to the science of fun. It all started back in 2010 with just two people and one monster – the cheerful green Om Nom, whose biggest passion are candies. Since then, Cut the Rope games have been downloaded more than 1.2 billion times (it’s on every 5th smartphone in the world!), and the team consists of more than 130 enthusiastic employees in London, Moscow and Barcelona offices."
+    },
+    {
+     "type": "paragraph",
+     "data": "Cut the Rope franchise aside, ZeptoLab released C.A.T.S. Crash Arena Turbo Stars and King of Thieves, massive multiplayer mobile titles with more than 200 million combined downloads so far. The company’s portfolio also includes Pudding Monsters and My Om Nom."
+    }
+   ],
+   "photos": [],
+   "color_logo": [],
+   "logo_light": {
+    "rawFile": {
+     "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/companies/light/25bb2450-3995-11ef-868a-8d8ea593a17c.png"
+    },
+    "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/companies/light/25bb2450-3995-11ef-868a-8d8ea593a17c.png",
+    "title": "Zeptolab.png"
+   },
+   "logo_dark": {
+    "rawFile": {
+     "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/companies/dark/25bf5440-3995-11ef-b2a7-2d61f04b8a9f.png"
+    },
+    "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/companies/dark/25bf5440-3995-11ef-b2a7-2d61f04b8a9f.png",
+    "title": "Zeptolab.png"
+   }
+  },
+  "directors": [
+   {
+    "id": 63,
+    "scope": "scholarship_pages.show.scholarship.directors",
+    "name": "Konstantin Mertsalov",
+    "first_name": "Konstantin",
+    "last_name": "Mertsalov",
+    "slug": "konstantin-mertsalov",
+    "category": "Practical",
+    "small_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d92c23b0-50b3-11ea-847b-1f06ddf45aaa.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d92c23b0-50b3-11ea-847b-1f06ddf45aaa.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d92c23b0-50b3-11ea-847b-1f06ddf45aaa.png"
+    },
+    "profile_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d92b54a0-50b3-11ea-a0db-15273717661a.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d92b54a0-50b3-11ea-a0db-15273717661a.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d92b54a0-50b3-11ea-a0db-15273717661a.png"
+    },
+    "current_position": "PhD, Director of Software Development Europe at Rational Retention",
+    "country": {
+     "id": 13,
+     "scope": "scholarship_pages.show.scholarship.directors.country",
+     "country_name": "Armenia",
+     "display_name": "Armenia",
+     "country_code": "am",
+     "country_flag": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/flags/4x3/d6edf920-50b3-11ea-b104-59045c256946.svg",
+     "country_phone_code": "+374",
+     "deleted": false,
+     "is_deleted": false
+    }
+   }
+  ],
+  "instructors": [
+   {
+    "id": 17,
+    "scope": "scholarship_pages.show.scholarship.instructors",
+    "name": "Ivan Puzyrevskiy",
+    "first_name": "Ivan",
+    "last_name": "Puzyrevskiy",
+    "slug": "ivan-puzyrevskiy",
+    "category": "Practical",
+    "small_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d8673cb0-50b3-11ea-86c2-f13e15a9f699.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d8673cb0-50b3-11ea-86c2-f13e15a9f699.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d8673cb0-50b3-11ea-86c2-f13e15a9f699.png"
+    },
+    "profile_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d8668160-50b3-11ea-a85f-f711992bf466.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d8668160-50b3-11ea-a85f-f711992bf466.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d8668160-50b3-11ea-a85f-f711992bf466.png"
+    },
+    "current_position": "Tech Lead at Yandex",
+    "country": {
+     "id": 179,
+     "scope": "scholarship_pages.show.scholarship.instructors.country",
+     "country_name": "Russian Federation",
+     "display_name": "Russian Federation",
+     "country_code": "ru",
+     "country_flag": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/flags/4x3/d7661430-50b3-11ea-9ddd-1d53bed9e1d0.svg",
+     "country_phone_code": "+7",
+     "deleted": false,
+     "is_deleted": false
+    }
+   },
+   {
+    "id": 47,
+    "scope": "scholarship_pages.show.scholarship.instructors",
+    "name": "Sergey Nikolenko",
+    "first_name": "Sergey",
+    "last_name": "Nikolenko",
+    "slug": "sergey-nikolenko",
+    "category": "Practical",
+    "small_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/35e68b20-80b3-11ea-86b0-6930319afa17.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/35e68b20-80b3-11ea-86b0-6930319afa17.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/35e68b20-80b3-11ea-86b0-6930319afa17.png"
+    },
+    "profile_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/049b5990-80b3-11ea-b025-2d18681d9515.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/049b5990-80b3-11ea-b025-2d18681d9515.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/049b5990-80b3-11ea-b025-2d18681d9515.png"
+    },
+    "current_position": "Leading Researcher at the Steklov Mathematical Institute, St. Petersburg",
+    "country": {
+     "id": 179,
+     "scope": "scholarship_pages.show.scholarship.instructors.country",
+     "country_name": "Russian Federation",
+     "display_name": "Russian Federation",
+     "country_code": "ru",
+     "country_flag": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/flags/4x3/d7661430-50b3-11ea-9ddd-1d53bed9e1d0.svg",
+     "country_phone_code": "+7",
+     "deleted": false,
+     "is_deleted": false
+    }
+   },
+   {
+    "id": 56,
+    "scope": "scholarship_pages.show.scholarship.instructors",
+    "name": "Emeli Dral",
+    "first_name": "Emeli",
+    "last_name": "Dral",
+    "slug": "emeli-dral",
+    "category": "Practical",
+    "small_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d90e1b90-50b3-11ea-b943-d50a23de0e3c.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d90e1b90-50b3-11ea-b943-d50a23de0e3c.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/small/d90e1b90-50b3-11ea-b943-d50a23de0e3c.png"
+    },
+    "profile_picture": {
+     "rawFile": {
+      "preview": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d90d2380-50b3-11ea-a8d7-559e7f7583b2.png"
+     },
+     "src": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d90d2380-50b3-11ea-a8d7-559e7f7583b2.png",
+     "title": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/professors/normal/d90d2380-50b3-11ea-a8d7-559e7f7583b2.png"
+    },
+    "current_position": "Chief Technical Officer & Co-founder at Evidently AI",
+    "country": {
+     "id": 225,
+     "scope": "scholarship_pages.show.scholarship.instructors.country",
+     "country_name": "United Kingdom",
+     "display_name": "United Kingdom",
+     "country_code": "gb",
+     "country_flag": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/images/flags/4x3/d7865fa0-50b3-11ea-8529-a90f220e88c4.svg",
+     "country_phone_code": "+44",
+     "deleted": false,
+     "is_deleted": false
+    }
+   }
+  ],
+  "mentors": []
+ },
+ "meta": {
+  "id": 669,
+  "scope": "scholarship_pages.show.meta",
+  "title": "Data Science Apprenticeship Zeptolab | Harbour.Space University",
+  "description": "Harbour.Space has partnered with Zeptolab to open the door for an exciting career in Data Science. We are offering driven talent the unique opportunity to study a Master’s at Harbour.Space while working as a Game Analyst Intern at Zeptolab.",
+  "abstract": "Harbour.Space has partnered with Zeptolab to open the door for an exciting career in Data Science. We are offering driven talent the unique opportunity to study a Master’s at Harbour.Space while working as a Game Analyst Intern at Zeptolab.",
+  "keywords": "",
+  "meta_image": null
+ },
+ "og_meta": {
+  "id": 1088,
+  "scope": "scholarship_pages.show.og_meta",
+  "page_url": "[current-page:url:absolute]",
+  "title": "Data Science Apprenticeship Zeptolab | Harbour.Space University",
+  "desc": "Harbour.Space has partnered with Zeptolab to open the door for an exciting career in Data Science. We are offering driven talent the unique opportunity to study a Master’s at Harbour.Space while working as a Game Analyst Intern at Zeptolab.",
+  "image_url": "https://harbour-space-storage.ams3.cdn.digitaloceanspaces.com/opengraph/567d3c10-1d31-11eb-95fe-677c57ec7fae.png"
+ },
+ "testimonials": []
+}
